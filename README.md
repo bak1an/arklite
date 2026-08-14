@@ -1,3 +1,5 @@
+
+
 # arklite
 
 Archive MySQL tables (or parts of them) into SQLite.
@@ -38,7 +40,7 @@ arklite -u <user> -d <database> -t <table> -o <output.sqlite>
 
 It will read the table schema from MySQL and will create a _similar_ schema for SQLite.
 
-SQLite table will have the same columns, similar types (where possible) and an index on id column.
+SQLite table will have the same columns, similar types (where possible) and a primary key on the id column.
 All the rest of indexes and constraints seen in the MySQL table will be ignored.
 
 Give it `--preview` flag to dry run and see queries it is going to execute without doing anything.
